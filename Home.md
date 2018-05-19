@@ -1,4 +1,9 @@
-Welcome to the react wiki!
+
+**组件化方面**
+
+1.模块化：从代码的角度来分析；把一些可复用的代码，抽离为简单的模块，便与项目的维护和开发；
+
+2.从UI界面的角度来分析；把一些可复用的UI元素，抽离为单独的组件。
 
 **react中使用JSX语法**
 
@@ -6,6 +11,4 @@ Welcome to the react wiki!
 
 2.语法糖（糖衣语法）：计算机语言中添加的某种语法，这种语法对语言的功能没有影响，更方便程序员对使用，增加程序对可读性，减少程序出错的几率。
 
-**React-components-Lifecycle**
 
-![image](F:\react\React-components-Lifecycle-1.png)
