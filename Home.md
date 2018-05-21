@@ -11,6 +11,10 @@
 
     虚拟DOM：用JS对象的形式，来模拟页面上DOM嵌套关系。（虚拟DOM是以JS对象的形式存在的）
 
+    本质：用JS对象，来模拟DOM元素和嵌套关系。
+  
+    目的：实现页面元素的高效更新。
+
 **react中使用JSX语法**
 
 1.X表示XML，是JS的一套语法糖，类似的还有CoffeeScript, TypeScript,但最终都会被解析成JS。
