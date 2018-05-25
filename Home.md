@@ -39,3 +39,23 @@
 **jsx中给元素天健class类名**：用className代替class，htmlFor代替label的for属性
 
 在jsx创建DOM的时候，所有的节点，必须有唯一的根节点包裹
+
+**React中创建组件的方式**
+
+1. 使用构造函数创建组件，如果需要接收外界传递的数据，需要在构造函数参数列表中使用`props`来接收；
+   必须要向外return一个合法的JSX创建的虚拟DOM。
+   `function Hello(props) {
+    console.log(props);
+    // 无论是React还是VUE，props都是只读属性，不能够被重新赋值
+  return <h1>{props.name}</h1>;
+
+};
+const user = {
+    name: 'zhangsan',
+    age: 19,
+    gender: 'nan'
+}
+ReactDOM.render(
+    <Hello name={user.name} ></Hello>,
+    document.getElementById('app')
+)`
