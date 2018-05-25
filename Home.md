@@ -44,18 +44,11 @@
 
 1. 使用构造函数创建组件，如果需要接收外界传递的数据，需要在构造函数参数列表中使用`props`来接收；
    必须要向外return一个合法的JSX创建的虚拟DOM。
-   `function Hello(props) {
-    console.log(props);
-    // 无论是React还是VUE，props都是只读属性，不能够被重新赋值
-  return <h1>{props.name}</h1>;
 
-};
-const user = {
-    name: 'zhangsan',
-    age: 19,
-    gender: 'nan'
-}
-ReactDOM.render(
-    <Hello name={user.name} ></Hello>,
-    document.getElementById('app')
-)`
+   - 父组件向子组件传递数据
+   - 使用{...obj}（es6的扩展运算符）来遍历数据
+   - 抽离组件，放到单独的文件中
+   - 组件的首字母必须是大写
+   - 添加Webpack配置项省略.jsx等文件后缀名
+
+
